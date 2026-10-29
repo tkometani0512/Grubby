@@ -1,0 +1,94 @@
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.json
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# KiCad generated files
+*-backups/
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak*
+*.kicad_pcb-bak*
+*.lck
+*autosave*
+fp-info-cache
+sym-lib-table~
+fp-lib-table~
+
+# FPGA generated output
+.Xil/
+*.jou
+*.str
+*.wdb
+*.vcd
+*.vpd
+*.vvp
+*.pb
+*.rpt
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+
+# Embedded build outputs
+.pio/
+arduino_build_*/
+Debug/
+Release/
+*.elf
+*.map
+*.o
+*.obj
+*.hex
+*.uf2
+
+# Recorded camera data and large local datasets
+recordings/
+captures/
+datasets/
+*.mp4
+*.avi
+*.mov
