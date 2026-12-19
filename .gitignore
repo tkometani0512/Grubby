@@ -92,3 +92,24 @@ datasets/
 *.mp4
 *.avi
 *.mov
+
+# KiCad autosave files
+#auto_saved_files#
+*auto_saved*
+_autosave-*
+
+# Curated portfolio demo videos (raw recordings remain ignored)
+*.MP4
+*.AVI
+*.MOV
+!/media/videos/IMG_6534.MOV
+!/media/videos/IMG_6550.MOV
+
+# Local credentials and operating-system / CAD working files
+.aws/
+.ssh/
+*.jks
+*.keystore
+*.sldprt~
+*.sldasm~
+~$*
